@@ -13,6 +13,7 @@ Serhii M. Ivanov
 - fillgapsREGa2.m	Adaptive method to filling gaps in the data.
 - kg_terms.m	Generates terms used by the reconstruction methodology.
 - main_AdaptiveREG.m - Start here. Main script for running the adaptive reconstruction workflow.
+- test_real_gaps_REGa.m - Test example on 15,000 hours using REGa to generate the Figure.
 # References and Data Sources
 ## OMNI2 Solar-Wind Data
 The solar-wind data used in this work are based on the OMNI2 dataset. For details on the OMNI2 dataset and the processing of hourly solar-wind measurements, see:
